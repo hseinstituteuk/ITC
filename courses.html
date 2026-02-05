@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses & Diplomas - Pakistan Engineering Institute (PEI)</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .courses-section { padding: 60px 0; min-height: 80vh; background-color: var(--color-light-green); }
+        .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .course-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); transition: transform 0.4s, box-shadow 0.4s; opacity: 0; }
+        .course-card:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(0,0,0,0.2); }
+        .course-card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 20px; }
+        .card-content h3 { color: var(--color-dark-blue); font-size: 1.5em; margin-bottom: 10px; }
+        .course-meta { display: flex; justify-content: space-between; margin-bottom: 15px; font-size: 0.9em; color: #666; }
+        .course-meta span i { color: var(--color-secondary); margin-right: 5px; }
+        .course-card .btn { width: 100%; margin: 0; padding: 10px; }
+
+        /* Course Detail Page Style (Simplified for a comprehensive card content) */
+        .detail-page { padding: 50px 0; }
+        .detail-header { text-align: center; margin-bottom: 40px; }
+        .detail-content { display: flex; gap: 40px; align-items: flex-start; }
+        .detail-image { flex: 1; max-width: 400px; border-radius: 10px; overflow: hidden; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+        .detail-image img { width: 100%; height: auto; display: block; }
+        .detail-info { flex: 2; }
+        .syllabus li { margin-bottom: 10px; list-style: disc; margin-left: 20px; }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Pakistan Engineering Institute</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="verification.html" target="_blank" class="special-link">Verify Diploma</a>
+                <a href="admission.html" target="_blank">Online Admission</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="courses-section">
+        <div class="container">
+            <h2 class="section-title animated-slide-down">📘 Our Accredited Diploma Programs</h2>
+            <div class="course-grid">
+
+                <div class="course-card animated-zoom-in delay-200">
+                    <img src="civil_engineering_placeholder.jpg" alt="Civil Engineering">
+                    <div class="card-content">
+                        <h3>Diploma in Civil Engineering</h3>
+                        <p>Focuses on construction, surveying, infrastructure planning, and structural design.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 2 Years</span>
+                            <span><i class="fas fa-graduation-cap"></i> Matric/O-Levels</span>
+                        </div>
+                        <a href="#civil-detail" class="btn btn-primary" target="_blank">View Details & Apply</a>
+                    </div>
+                </div>
+
+                <div class="course-card animated-zoom-in delay-400">
+                    <img src="electrical_engineering_placeholder.jpg" alt="Electrical Engineering">
+                    <div class="card-content">
+                        <h3>Diploma in Electrical Engineering</h3>
+                        <p>Power generation, distribution, circuit design, and industrial electronics.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 2 Years</span>
+                            <span><i class="fas fa-graduation-cap"></i> Matric/O-Levels</span>
+                        </div>
+                        <a href="#electrical-detail" class="btn btn-primary" target="_blank">View Details & Apply</a>
+                    </div>
+                </div>
+
+                <div class="course-card animated-zoom-in delay-600">
+                    <img src="safety_engineering_placeholder.jpg" alt="Safety Engineering">
+                    <div class="card-content">
+                        <h3>Diploma in Safety Engineering (HSE)</h3>
+                        <p>International standards (IOSH/NEBOSH aligned), risk assessment, and site safety.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 1 Year</span>
+                            <span><i class="fas fa-graduation-cap"></i> Intermediate/A-Levels</span>
+                        </div>
+                        <a href="#safety-detail" class="btn btn-primary" target="_blank">View Details & Apply</a>
+                    </div>
+                </div>
+
+                <div class="course-card animated-zoom-in delay-800">
+                    <img src="hvac_technology_placeholder.jpg" alt="HVAC Technology">
+                    <div class="card-content">
+                        <h3>HVAC Technology</h3>
+                        <p>Heating, Ventilation, and Air Conditioning installation and maintenance.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 6 Months</span>
+                            <span><i class="fas fa-graduation-cap"></i> Matric/Relevant Exp.</span>
+                        </div>
+                        <a href="#hvac-detail" class="btn btn-primary" target="_blank">View Details & Apply</a>
+                    </div>
+                </div>
+                
+                <div class="course-card animated-zoom-in delay-1000">
+                    <img src="solar_technician_placeholder.jpg" alt="Solar Technician">
+                    <div class="card-content">
+                        <h3>Solar Technician</h3>
+                        <p>Design, installation, and maintenance of photovoltaic (PV) solar systems.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 3 Months</span>
+                            <span><i class="fas fa-graduation-cap"></i> Middle/Matric</span>
+                        </div>
+                        <a href="#solar-detail" class="btn btn-primary" target="_blank">View Details & Apply</a>
+                    </div>
+                </div>
+
+                <div class="course-card animated-zoom-in delay-1200">
+                    <img src="it_engineering_placeholder.jpg" alt="IT & Computer Engineering">
+                    <div class="card-content">
+                        <h3>IT & Computer Engineering</h3>
+                        <p>Network infrastructure, software fundamentals, and hardware maintenance.</p>
+                        <div class="course-meta">
+                            <span><i class="fas fa-clock"></i> 1 Year</span>
+                            <span><i class="fas fa-graduation-cap"></i> Intermediate</span>
+                        </div>
+                        <a href="#it-detail" class="btn btn-primary" target="_blank">View Details & Apply</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="civil-detail" class="detail-page bg-light-green">
+        <div class="container animated-slide-up">
+            <div class="detail-header">
+                <h2 style="color: var(--color-secondary);">Diploma in Civil Engineering</h2>
+                <p>Building the nation's infrastructure with expertise.</p>
+            </div>
+            <div class="detail-content">
+                <div class="detail-image">
+                    <img src="civil_detail_large_placeholder.jpg" alt="Civil Engineering Practical">
+                    <p style="padding: 10px; text-align: center; background: #eee;">Duration: **2 Years** | Eligibility: **Matric / O-Levels**</p>
+                </div>
+                <div class="detail-info">
+                    <h3>Detailed Syllabus & Scope</h3>
+                    <p>This diploma provides comprehensive knowledge in structural integrity, quantity surveying, highway engineering, and construction management.</p>
+                    <ul class="syllabus">
+                        <li>Engineering Drawing & AutoCAD</li>
+                        <li>Building Materials & Construction Practices</li>
+                        <li>Quantity Surveying and Cost Estimation</li>
+                        <li>Structural Analysis and Design Principles</li>
+                        <li>Highway and Water Resources Engineering</li>
+                        <li>Practical Site Management & Safety</li>
+                    </ul>
+                    <h4>Career Scope</h4>
+                    <p>Graduates work as Site Supervisors, Draftsmen, Quantity Surveyors, Construction Managers, and Civil Technicians in both government (C&W, NADRA, CDA) and private sectors.</p>
+                    <a href="admission.html" target="_blank" class="btn btn-secondary" style="margin-top: 20px;"><i class="fas fa-user-plus"></i> Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Pakistan Engineering Institute (PEI). All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

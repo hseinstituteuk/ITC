@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Diploma - Pakistan Engineering Institute (PEI)</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .verification-page { padding: 80px 0; min-height: 80vh; background-color: var(--color-light-green); }
+        .verification-card { max-width: 600px; margin: 0 auto; padding: 40px; background: white; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .verification-card h2 { text-align: center; color: var(--color-primary); margin-bottom: 30px; }
+        .verification-card input { width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px; font-size: 1em; }
+        .verification-card .btn { width: 100%; }
+        .verification-card p { text-align: center; margin-top: 15px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="verification-page">
+        <div class="verification-card">
+            <h2>🔍 Official Diploma Verification System</h2>
+            <p>Enter the details exactly as they appear on the certificate to verify its authenticity.</p>
+            <form id="verificationForm">
+                <input type="text" id="certNumber" placeholder="Registration / Certificate Number (e.g., PEI-CIV-2022-4567)" required>
+                <input type="text" id="studentName" placeholder="Student Name (Full Name on Certificate)" required>
+                <input type="text" id="cnicPassport" placeholder="CNIC / Passport Number (Optional)">
+                <button type="submit" class="btn btn-primary">Verify Diploma</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
